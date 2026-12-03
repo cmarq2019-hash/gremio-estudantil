@@ -1,5 +1,5 @@
 function tocaSom(idElementoaudio){
-const elemento = document.querySelector(seletorAudio);
+const elemento = document.querySelector(idElementoaudio);
 if (elemento && elemento.localName === 'audio'){
     elemento.play();
 
@@ -29,7 +29,7 @@ for(let contador = 0; contador < listaDeTeclas.length; contador++){
     }
 
 }
-  
+
     tecla.onkeydown = function (evento){
       if(evento.code==='Enter')
       tecla.classList.remove('ativa');
