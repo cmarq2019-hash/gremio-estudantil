@@ -32,6 +32,6 @@ for(let contador = 0; contador < listaDeTeclas.length; contador++){
 
     tecla.onkeydown = function (evento){
       if(evento.code==='Enter')
-      tecla.classList.remove('ativa');
+      tecla.classList.add('ativa');
     
 }
